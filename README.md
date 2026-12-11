@@ -41,3 +41,19 @@ Open the local URL printed by Streamlit (normally http://127.0.0.1:8501). Light/
 Run dashboard checks with `python -m unittest dashboard_checks -v`. CI runs both core and dashboard tests. No hosted deployment or clinical validation is claimed.
 
 [![Tests](https://github.com/Devil-506/CardioSignal-AI/actions/workflows/tests.yml/badge.svg)](https://github.com/Devil-506/CardioSignal-AI/actions/workflows/tests.yml)
+
+
+## V3 — Reproducible engineering evidence
+
+Train on 120 traces, test on 40 independently seeded traces under four sampling/window conditions. Compare balanced accuracy, confusion matrices and class-wise results. Changing sampling and window length may affect beat-count features; these stress tests document that sensitivity. No real ECG or clinical validation.
+
+Run `python validation.py` after installing the core requirements. The Tests workflow also uploads the generated JSON and installed dependency versions as the **engineering-evidence** artifact. Results are computed, not hard-coded; artifacts expire after 30 days.
+
+### Local dashboard container
+
+```bash
+docker build -f Dockerfile.dashboard -t medtech-dashboard .
+docker run --rm -p 127.0.0.1:8501:8501 medtech-dashboard
+```
+
+Open http://127.0.0.1:8501. A manually triggered container smoke-test workflow is included. No public deployment is implied. See [security notes](SECURITY.md).
