@@ -2,7 +2,7 @@
 
 Synthetic ECG generation, bandpass filtering, QRS detection and HRV analysis.
 
-**Status:** Educational engineering prototype using synthetic data only. AI-assisted implementation; review before claiming independent authorship. Not clinically validated or suitable for patient care or safety-critical deployment.
+**Status:** Educational engineering prototype with a synthetic interactive demo and a separate public-dataset benchmark. AI-assisted implementation; review before claiming independent authorship. Not clinically validated or suitable for patient care or safety-critical deployment.
 
 ## Quick start
 
@@ -73,3 +73,15 @@ flowchart LR
 ```
 
 Project-specific accent, native light/dark mode, interactive engineering evidence and JSON export. The [Browser demonstration workflow](https://github.com/Devil-506/CardioSignal-AI/actions/workflows/browser.yml) generates real desktop and mobile screenshots by executing the main demo. Download the application-screenshots artifact from a successful run. Browser smoke checks are not a full usability audit.
+
+
+## V5 — Public dataset benchmark: MIT-BIH Arrhythmia Database (PhysioNet)
+
+Moody & Mark (2005), MIT-BIH Arrhythmia Database v1.0.0, https://doi.org/10.13026/C2F305 (ODC Attribution 1.0). Original publication: Moody & Mark, IEEE EMB 20(3), 45–50 (2001). Fixed 10-record exploratory beat-detection benchmark, independent of the synthetic classifier. Download through WFDB or pass --root to local records. No raw ECG is committed or uploaded.
+
+```bash
+python -m pip install -r requirements-public.txt
+python public_benchmark.py
+```
+
+The separate [public benchmark workflow](https://github.com/Devil-506/CardioSignal-AI/actions/workflows/public-benchmark.yml) downloads public data as needed and publishes only aggregate metrics and dependency versions. The interactive dashboard still uses synthetic data. No results are asserted until the workflow has actually completed. Raw datasets remain outside version control.
