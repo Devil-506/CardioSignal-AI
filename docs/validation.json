@@ -1,0 +1,187 @@
+{
+  "training_traces": 120,
+  "test_traces_per_condition": 40,
+  "labels": [
+    "regular synthetic",
+    "irregular synthetic"
+  ],
+  "conditions": [
+    {
+      "condition": "nominal",
+      "sampling_hz": 250,
+      "window_s": 20,
+      "n": 40,
+      "balanced_accuracy": 1.0,
+      "confusion_matrix": [
+        [
+          20,
+          0
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 20.0
+        },
+        "1": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 20.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        }
+      }
+    },
+    {
+      "condition": "short_window",
+      "sampling_hz": 250,
+      "window_s": 8,
+      "n": 40,
+      "balanced_accuracy": 0.975,
+      "confusion_matrix": [
+        [
+          20,
+          0
+        ],
+        [
+          1,
+          19
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 0.9523809523809523,
+          "recall": 1.0,
+          "f1-score": 0.975609756097561,
+          "support": 20.0
+        },
+        "1": {
+          "precision": 1.0,
+          "recall": 0.95,
+          "f1-score": 0.9743589743589743,
+          "support": 20.0
+        },
+        "accuracy": 0.975,
+        "macro avg": {
+          "precision": 0.9761904761904762,
+          "recall": 0.975,
+          "f1-score": 0.9749843652282677,
+          "support": 40.0
+        },
+        "weighted avg": {
+          "precision": 0.9761904761904763,
+          "recall": 0.975,
+          "f1-score": 0.9749843652282676,
+          "support": 40.0
+        }
+      }
+    },
+    {
+      "condition": "lower_sampling",
+      "sampling_hz": 125,
+      "window_s": 20,
+      "n": 40,
+      "balanced_accuracy": 1.0,
+      "confusion_matrix": [
+        [
+          20,
+          0
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 20.0
+        },
+        "1": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 20.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        }
+      }
+    },
+    {
+      "condition": "higher_sampling",
+      "sampling_hz": 500,
+      "window_s": 20,
+      "n": 40,
+      "balanced_accuracy": 1.0,
+      "confusion_matrix": [
+        [
+          20,
+          0
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 20.0
+        },
+        "1": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 20.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        }
+      }
+    }
+  ],
+  "warning": "Generator-shift stress test, not clinical arrhythmia classification. Test conditions share seed IDs for paired comparison."
+}
