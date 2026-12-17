@@ -1,5 +1,7 @@
 # CardioSignal AI
 
+[← Portfolio biomédical / Biomedical engineering portfolio](https://github.com/Devil-506/ai_chatbot_frontend/blob/main/PORTFOLIO.md)
+
 Synthetic ECG generation, bandpass filtering, QRS detection and HRV analysis.
 
 [![Tests](https://github.com/Devil-506/CardioSignal-AI/actions/workflows/tests.yml/badge.svg)](https://github.com/Devil-506/CardioSignal-AI/actions/workflows/tests.yml)
