@@ -38,6 +38,10 @@ flowchart LR
 
 Synthetic ECG → Butterworth bandpass → QRS peaks → RR intervals → SDNN/RMSSD → random forest. Held-out split by synthetic trace. Labels represent simulated patterns, not clinical diagnoses. Real ECG requires validated detection and patient-wise evaluation.
 
+## Compare your run with the published results
+
+Open **Engineering evidence** to inspect the saved measurements. Select **Run extended validation** to calculate a fresh set under the same conditions. The table shows both runs and their signed differences. Select **Export measurements CSV** to save the comparison. Measurements may vary by machine and library version.
+
 ## Reproduce the validation
 
 Train on 120 traces, test on 40 independently seeded traces under four sampling/window conditions. Compare balanced accuracy, confusion matrices and class-wise results. Changing sampling and window length may affect beat-count features; these stress tests document that sensitivity. No real ECG or clinical validation.
