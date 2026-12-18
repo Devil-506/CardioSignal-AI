@@ -75,6 +75,14 @@ A fixed detector was evaluated on eight 120-second MLII excerpts from MIT-BIH Ar
 
 Reproduce with `pip install -r requirements-recorded.txt` and `python recorded_benchmark.py`. Public signals are fetched at runtime and not committed.
 
+## External ECG validation: INCART
+
+Without adjusting the existing detector, the first 120 seconds of every fifth record (I01–I71) from [INCART 1.0.0](https://physionet.org/content/incartdb/1.0.0/) were evaluated using lead II at 257 Hz. This independent database contains recordings from a different source than MIT-BIH. The 15 selected excerpts total 30 minutes, with possible shared original Holter recordings.
+
+Sensitivity **97.47%**, PPV **93.74%**, F1 **95.57%**; 2200 true positives, 147 false positives, 57 false negatives. This is external algorithm validation, not independent patient-level or clinical validation. No test-based parameter tuning.
+
+[Complete report](docs/external-incart-2026-12-18.json) · [CI execution](https://github.com/Devil-506/CardioSignal-AI/actions/runs/50323906017)
+
 ## Scope and development
 
 This educational prototype was developed with AI assistance. It has no clinical validation and should never guide patient care or safety-critical decisions. See the [security notes](SECURITY.md).
