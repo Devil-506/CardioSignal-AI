@@ -15,10 +15,18 @@ def ecg(seed=0, irregular=False, fs=250, seconds=20):
         beat+=float(np.clip(rng.normal(.8,.19 if irregular else .025),.42,1.3))
     return signal
 
-def analyze(signal,fs=250):
-    if fs<=80 or len(signal)<fs*3: raise ValueError('Need at least 3 seconds, fs > 80 Hz')
+def detect_peaks(signal,fs=250):
+    signal=np.asarray(signal,dtype=float)
+    if not np.isfinite(fs) or fs<=80 or signal.ndim!=1 or len(signal)<fs*3:
+        raise ValueError('Need a one-dimensional signal, at least 3 seconds, fs > 80 Hz')
+    if not np.isfinite(signal).all(): raise ValueError('Signal contains missing or non-finite samples')
     filtered=sosfiltfilt(butter(3,[.5,35],fs=fs,btype='bandpass',output='sos'),signal)
+    if not np.isfinite(filtered).all(): raise ValueError('Non-finite filtered signal')
     peaks,_=find_peaks(filtered,distance=int(.35*fs),prominence=.4)
+    return peaks
+
+def analyze(signal,fs=250):
+    peaks=detect_peaks(signal,fs)
     rr=np.diff(peaks)/fs
     if len(rr)<2: raise ValueError('Not enough detected beats')
     return {'heart_rate_bpm':float(60/rr.mean()),'sdnn_ms':float(rr.std(ddof=1)*1000),'rmssd_ms':float(np.sqrt(np.mean(np.diff(rr)**2))*1000),'beat_count':len(peaks)}
