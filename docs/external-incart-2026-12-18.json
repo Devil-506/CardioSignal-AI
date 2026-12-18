@@ -1,0 +1,187 @@
+{
+  "dataset": "St Petersburg INCART 12-lead Arrhythmia Database 1.0.0",
+  "source": "https://physionet.org/content/incartdb/1.0.0/",
+  "sampling_hz": 257,
+  "lead": "II",
+  "duration_seconds_per_record": 120,
+  "record_selection": "Every fifth record, I01 through I71, first 120 seconds; fixed in advance",
+  "detector": "Existing unchanged bandpass and positive-peak 0.4 mV prominence",
+  "tolerance_ms": 150,
+  "records": [
+    {
+      "record": "I01",
+      "reference_beats": 189,
+      "tp": 167,
+      "fp": 22,
+      "fn": 22,
+      "sensitivity": 0.8835978835978836,
+      "positive_predictive_value": 0.8835978835978836,
+      "f1": 0.8835978835978836,
+      "matched_mean_absolute_error_ms": 6.593816258533517
+    },
+    {
+      "record": "I06",
+      "reference_beats": 162,
+      "tp": 162,
+      "fp": 0,
+      "fn": 0,
+      "sensitivity": 1,
+      "positive_predictive_value": 1,
+      "f1": 1,
+      "matched_mean_absolute_error_ms": 8.16640245952827
+    },
+    {
+      "record": "I11",
+      "reference_beats": 127,
+      "tp": 127,
+      "fp": 20,
+      "fn": 0,
+      "sensitivity": 1,
+      "positive_predictive_value": 0.8639455782312925,
+      "f1": 0.927007299270073,
+      "matched_mean_absolute_error_ms": 2.022120775759061
+    },
+    {
+      "record": "I16",
+      "reference_beats": 93,
+      "tp": 93,
+      "fp": 0,
+      "fn": 0,
+      "sensitivity": 1,
+      "positive_predictive_value": 1,
+      "f1": 1,
+      "matched_mean_absolute_error_ms": 18.15823605706874
+    },
+    {
+      "record": "I21",
+      "reference_beats": 144,
+      "tp": 144,
+      "fp": 0,
+      "fn": 0,
+      "sensitivity": 1,
+      "positive_predictive_value": 1,
+      "f1": 1,
+      "matched_mean_absolute_error_ms": 0.7836143536532642
+    },
+    {
+      "record": "I26",
+      "reference_beats": 86,
+      "tp": 86,
+      "fp": 85,
+      "fn": 0,
+      "sensitivity": 1,
+      "positive_predictive_value": 0.5029239766081871,
+      "f1": 0.669260700389105,
+      "matched_mean_absolute_error_ms": 1.900280517600217
+    },
+    {
+      "record": "I31",
+      "reference_beats": 242,
+      "tp": 229,
+      "fp": 7,
+      "fn": 13,
+      "sensitivity": 0.9462809917355371,
+      "positive_predictive_value": 0.9703389830508474,
+      "f1": 0.9581589958158996,
+      "matched_mean_absolute_error_ms": 10.95950928584779
+    },
+    {
+      "record": "I36",
+      "reference_beats": 321,
+      "tp": 306,
+      "fp": 0,
+      "fn": 15,
+      "sensitivity": 0.9532710280373832,
+      "positive_predictive_value": 1,
+      "f1": 0.9760765550239234,
+      "matched_mean_absolute_error_ms": 4.2979578342361595
+    },
+    {
+      "record": "I41",
+      "reference_beats": 101,
+      "tp": 100,
+      "fp": 0,
+      "fn": 1,
+      "sensitivity": 0.9900990099009901,
+      "positive_predictive_value": 1,
+      "f1": 0.9950248756218906,
+      "matched_mean_absolute_error_ms": 9.53307392996109
+    },
+    {
+      "record": "I46",
+      "reference_beats": 145,
+      "tp": 145,
+      "fp": 0,
+      "fn": 0,
+      "sensitivity": 1,
+      "positive_predictive_value": 1,
+      "f1": 1,
+      "matched_mean_absolute_error_ms": 6.601368576412184
+    },
+    {
+      "record": "I51",
+      "reference_beats": 163,
+      "tp": 163,
+      "fp": 7,
+      "fn": 0,
+      "sensitivity": 1,
+      "positive_predictive_value": 0.9588235294117647,
+      "f1": 0.978978978978979,
+      "matched_mean_absolute_error_ms": 9.763433673104009
+    },
+    {
+      "record": "I56",
+      "reference_beats": 124,
+      "tp": 118,
+      "fp": 5,
+      "fn": 6,
+      "sensitivity": 0.9516129032258065,
+      "positive_predictive_value": 0.959349593495935,
+      "f1": 0.9554655870445344,
+      "matched_mean_absolute_error_ms": 142.81474642221198
+    },
+    {
+      "record": "I61",
+      "reference_beats": 97,
+      "tp": 97,
+      "fp": 0,
+      "fn": 0,
+      "sensitivity": 1,
+      "positive_predictive_value": 1,
+      "f1": 1,
+      "matched_mean_absolute_error_ms": 2.687632877371736
+    },
+    {
+      "record": "I66",
+      "reference_beats": 160,
+      "tp": 160,
+      "fp": 1,
+      "fn": 0,
+      "sensitivity": 1,
+      "positive_predictive_value": 0.9937888198757764,
+      "f1": 0.9968847352024922,
+      "matched_mean_absolute_error_ms": 1.7266536964980546
+    },
+    {
+      "record": "I71",
+      "reference_beats": 103,
+      "tp": 103,
+      "fp": 0,
+      "fn": 0,
+      "sensitivity": 1,
+      "positive_predictive_value": 1,
+      "f1": 1,
+      "matched_mean_absolute_error_ms": 1.5488647954365153
+    }
+  ],
+  "aggregate": {
+    "tp": 2200,
+    "fp": 147,
+    "fn": 57,
+    "sensitivity": 0.974745237040319,
+    "positive_predictive_value": 0.9373668512995313,
+    "f1": 0.9556907037358818
+  },
+  "scope": "External database, not independent patient counts: excerpts may come from shared original Holter records. No clinical validation.",
+  "evidence_run": "https://github.com/Devil-506/CardioSignal-AI/actions/runs/50323906017"
+}
