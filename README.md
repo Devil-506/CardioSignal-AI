@@ -67,6 +67,14 @@ python public_benchmark.py
 
 The separate [public benchmark workflow](https://github.com/Devil-506/CardioSignal-AI/actions/workflows/public-benchmark.yml) downloads public data as needed and publishes only aggregate metrics and dependency versions. The interactive dashboard still uses synthetic data. Raw datasets remain outside version control.
 
+## Recorded ECG benchmark (18 December 2026)
+
+A fixed detector was evaluated on eight 120-second MLII excerpts from MIT-BIH Arrhythmia Database 1.0.0 (PhysioNet, https://doi.org/10.13026/C2F305). One-to-one temporal matching at ±150 ms produced 1,171 true positives, 54 false positives and 53 false negatives: sensitivity **95.67%**, positive predictive value **95.59%**, F1 **95.63%**. The result covers 16 minutes and 1,224 annotated beats, not the full database. It does not assess arrhythmia classification or clinical performance.
+
+[Per-record results](docs/recorded-ecg-2026-12-18.json) · [CI execution](https://github.com/Devil-506/CardioSignal-AI/actions/runs/50270379223)
+
+Reproduce with `pip install -r requirements-recorded.txt` and `python recorded_benchmark.py`. Public signals are fetched at runtime and not committed.
+
 ## Scope and development
 
 This educational prototype was developed with AI assistance. It has no clinical validation and should never guide patient care or safety-critical decisions. See the [security notes](SECURITY.md).
