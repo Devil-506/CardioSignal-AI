@@ -6,3 +6,8 @@ class TestECG(unittest.TestCase):
     def test_short(self):
         with self.assertRaises(ValueError): analyze([0]*100)
     def test_model(self): self.assertGreaterEqual(experiment()['accuracy'],.8)
+
+    def test_invalid_signal(self):
+        import numpy as np
+        for signal,fs in [(np.zeros((1000,2)),250),(np.full(1000,np.nan),250),(np.full(1000,np.inf),250),(np.zeros(1000),float('nan'))]:
+            with self.assertRaises(ValueError): analyze(signal,fs)
