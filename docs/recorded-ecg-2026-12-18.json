@@ -1,0 +1,114 @@
+{
+  "dataset": "MIT-BIH Arrhythmia Database 1.0.0",
+  "record_seconds": 120,
+  "tolerance_ms": 150,
+  "detector": "unchanged positive-peak filter, fixed 0.4 mV prominence",
+  "records": [
+    {
+      "record": "100",
+      "lead": "MLII",
+      "reference_beats": 148,
+      "tp": 148,
+      "fp": 0,
+      "fn": 0,
+      "sensitivity": 1,
+      "positive_predictive_value": 1,
+      "f1": 1,
+      "mean_absolute_matched_error_ms": 0.31906906906906907
+    },
+    {
+      "record": "101",
+      "lead": "MLII",
+      "reference_beats": 140,
+      "tp": 140,
+      "fp": 1,
+      "fn": 0,
+      "sensitivity": 1,
+      "positive_predictive_value": 0.9929078014184397,
+      "f1": 0.99644128113879,
+      "mean_absolute_matched_error_ms": 1.2103174603174602
+    },
+    {
+      "record": "103",
+      "lead": "MLII",
+      "reference_beats": 140,
+      "tp": 140,
+      "fp": 1,
+      "fn": 0,
+      "sensitivity": 1,
+      "positive_predictive_value": 0.9929078014184397,
+      "f1": 0.99644128113879,
+      "mean_absolute_matched_error_ms": 0.615079365079365
+    },
+    {
+      "record": "105",
+      "lead": "MLII",
+      "reference_beats": 166,
+      "tp": 166,
+      "fp": 0,
+      "fn": 0,
+      "sensitivity": 1,
+      "positive_predictive_value": 1,
+      "f1": 1,
+      "mean_absolute_matched_error_ms": 1.639892904953146
+    },
+    {
+      "record": "109",
+      "lead": "MLII",
+      "reference_beats": 176,
+      "tp": 176,
+      "fp": 0,
+      "fn": 0,
+      "sensitivity": 1,
+      "positive_predictive_value": 1,
+      "f1": 1,
+      "mean_absolute_matched_error_ms": 2.6830808080808084
+    },
+    {
+      "record": "111",
+      "lead": "MLII",
+      "reference_beats": 138,
+      "tp": 137,
+      "fp": 1,
+      "fn": 1,
+      "sensitivity": 0.9927536231884058,
+      "positive_predictive_value": 0.9927536231884058,
+      "f1": 0.9927536231884058,
+      "mean_absolute_matched_error_ms": 2.4939172749391725
+    },
+    {
+      "record": "118",
+      "lead": "MLII",
+      "reference_beats": 147,
+      "tp": 147,
+      "fp": 0,
+      "fn": 0,
+      "sensitivity": 1,
+      "positive_predictive_value": 1,
+      "f1": 1,
+      "mean_absolute_matched_error_ms": 3.212396069538926
+    },
+    {
+      "record": "200",
+      "lead": "MLII",
+      "reference_beats": 169,
+      "tp": 117,
+      "fp": 51,
+      "fn": 52,
+      "sensitivity": 0.6923076923076923,
+      "positive_predictive_value": 0.6964285714285714,
+      "f1": 0.6943620178041543,
+      "mean_absolute_matched_error_ms": 3.869895536562203
+    }
+  ],
+  "aggregate": {
+    "tp": 1171,
+    "fp": 54,
+    "fn": 53,
+    "sensitivity": 0.9566993464052288,
+    "positive_predictive_value": 0.9559183673469388,
+    "f1": 0.9563086974275214
+  },
+  "scope": "Exploratory fixed excerpts, not full database or clinical validation; no arrhythmia diagnosis.",
+  "evidence_run": "https://github.com/Devil-506/CardioSignal-AI/actions/runs/50270379223"
+}
